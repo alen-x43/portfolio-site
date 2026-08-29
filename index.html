@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Mulearn — Electronics Student & Robot Builder</title>
+  <meta name="description" content="Portfolio of John Mulearn, a first-year Electronics and Communication Engineering student at Kochi Institute of Technology. Building robots, sketching UIs, and exploring embedded systems." />
+  <meta name="author" content="John Mulearn" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Preconnect for Google Fonts performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- ================================================================
+     NAVBAR
+================================================================ -->
+<nav class="navbar" id="mainNav" role="navigation" aria-label="Main navigation">
+  <a href="#hero" class="nav-brand" aria-label="John Mulearn home">JM.</a>
+
+  <ul class="nav-links" role="list">
+    <li><a href="#about"          aria-label="About section">About</a></li>
+    <li><a href="#education"      aria-label="Education section">Education</a></li>
+    <li><a href="#skills"         aria-label="Skills section">Skills</a></li>
+    <li><a href="#projects"       aria-label="Projects section">Projects</a></li>
+    <li><a href="#experience"     aria-label="Experience section">Experience</a></li>
+    <li><a href="#achievements"   aria-label="Achievements section">Achievements</a></li>
+    <li><a href="#contact"        aria-label="Contact section">Contact</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#extracurricular">Extracurricular</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- ================================================================
+     HERO
+================================================================ -->
+<section id="hero">
+  <!-- Floating bubbles -->
+  <div class="bubble-field" aria-hidden="true">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+
+  <div class="hero-inner">
+    <!-- Portrait -->
+    <div class="hero-portrait reveal">
+      <div class="portrait-ring">
+        <img
+          src="portrait.jpg"
+          alt="Portrait of John Mulearn"
+          class="portrait-img"
+          width="260" height="260"
+        />
+      </div>
+    </div>
+
+    <!-- Text -->
+    <div class="hero-text reveal">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">John Mulearn</h1>
+      <p class="hero-tagline">Electronics Student&nbsp;|&nbsp;Building Cool Robots</p>
+      <p class="hero-location">
+        <!-- Pin icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Kochi, Kerala, India
+      </p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" id="hero-view-work">
+          <!-- Briefcase icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline" id="hero-get-in-touch">
+          <!-- Mail icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Get In Touch
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="mailto:john.mulearn@gmail.com" class="social-link" id="hero-email" aria-label="Send email to John Mulearn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/johnmulearn" class="social-link" id="hero-linkedin" aria-label="John Mulearn on LinkedIn" target="_blank" rel="noopener noreferrer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://github.com/johnmulearn" class="social-link" id="hero-github" aria-label="John Mulearn on GitHub" target="_blank" rel="noopener noreferrer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave: Hero → About -->
+<div class="wave-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#15102e"/>
+  </svg>
+</div>
+
+<!-- ================================================================
+     ABOUT
+================================================================ -->
+<section id="about">
+  <div class="container">
+    <div class="about-inner">
+      <!-- Left: visual card -->
+      <div class="about-visual reveal">
+        <div class="about-card-visual">
+          <p style="font-size:0.85rem;color:var(--clr-text-muted);text-transform:uppercase;letter-spacing:0.1em;font-weight:600;margin-bottom:0.5rem;">What I do</p>
+          <div class="about-icon-grid">
+            <div class="about-icon-item">
+              <!-- Chip icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+              <span>Circuit Design</span>
+            </div>
+            <div class="about-icon-item">
+              <!-- Bot icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M9 12v4M15 12v4"/></svg>
+              <span>Robotics</span>
+            </div>
+            <div class="about-icon-item">
+              <!-- Pen tool icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 16.276a1 1 0 0 0 .776.746L13 18.5"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg>
+              <span>UI Sketching</span>
+            </div>
+            <div class="about-icon-item">
+              <!-- Code icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <span>Embedded C</span>
+            </div>
+            <div class="about-icon-item">
+              <!-- Zap icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+              <span>Electronics</span>
+            </div>
+            <div class="about-icon-item">
+              <!-- Figma icon proxy -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/><path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/></svg>
+              <span>Figma</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: text -->
+      <div class="reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">A peek <span>behind the bench</span></h2>
+        <p class="about-bio">
+          I'm a first-year Electronics and Communication student who loves tinkering with circuits and building small robots in my hostel room. When I'm not soldering something, I'm usually sketching UI designs for apps I'll probably never finish.
+        </p>
+        <ul class="about-detail-list">
+          <li class="about-detail-item">
+            <span class="dot"></span>
+            <span><strong>Degree:</strong> B.Tech — Electronics &amp; Communication Engineering</span>
+          </li>
+          <li class="about-detail-item">
+            <span class="dot"></span>
+            <span><strong>Institution:</strong> Kochi Institute of Technology</span>
+          </li>
+          <li class="about-detail-item">
+            <span class="dot"></span>
+            <span><strong>Year:</strong> First Year (2025–2029)</span>
+          </li>
+          <li class="about-detail-item">
+            <span class="dot"></span>
+            <span><strong>Location:</strong> Kochi, Kerala, India</span>
+          </li>
+          <li class="about-detail-item">
+            <span class="dot"></span>
+            <span><strong>Interests:</strong> Robotics, Embedded Systems, UI Design, Storytelling</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave: About → Education -->
+<div class="wave-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,0 C480,80 960,0 1440,60 L1440,80 L0,80 Z" fill="#0d0720"/>
+  </svg>
+</div>
+
+<!-- ================================================================
+     EDUCATION
+================================================================ -->
+<section id="education">
+  <div class="container">
+    <span class="section-tag reveal">Education</span>
+    <h2 class="section-title reveal">Where I'm <span>learning</span></h2>
+    <p class="section-sub reveal">Academic foundations and credentials.</p>
+
+    <div class="edu-card reveal">
+      <div class="edu-icon" aria-hidden="true">
+        <!-- Graduation cap icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      </div>
+      <div class="edu-body">
+        <h3 class="edu-institution">Kochi Institute of Technology</h3>
+        <p class="edu-degree">Bachelor of Technology — Electronics and Communication Engineering</p>
+        <div class="edu-meta">
+          <span class="edu-badge">2025 – 2029</span>
+          <span class="edu-badge">CGPA: 76%</span>
+          <span class="edu-badge">Kochi, Kerala</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave: Education → Skills -->
+<div class="wave-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,60 C360,0 1080,80 1440,20 L1440,80 L0,80 Z" fill="#15102e"/>
+  </svg>
+</div>
+
+<!-- ================================================================
+     SKILLS
+================================================================ -->
+<section id="skills">
+  <div class="container">
+    <span class="section-tag reveal">Skills</span>
+    <h2 class="section-title reveal">My <span>toolkit</span></h2>
+    <p class="section-sub reveal">A blend of technical know-how and human skills.</p>
+
+    <div class="skills-grid">
+      <!-- Technical -->
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+          Technical Skills
+        </h3>
+        <div class="skill-pills">
+          <span class="pill pill-tech">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+            Arduino
+          </span>
+          <span class="pill pill-tech">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            C
+          </span>
+          <span class="pill pill-tech">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
+            MATLAB
+          </span>
+          <span class="pill pill-tech">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/><circle cx="15.5" cy="12.5" r="3.5"/><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/></svg>
+            Figma
+          </span>
+          <span class="pill pill-tech">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+            Basic PCB Design
+          </span>
+        </div>
+      </div>
+
+      <!-- Soft -->
+      <div class="skill-group reveal">
+        <h3 class="skill-group-title">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Soft Skills
+        </h3>
+        <div class="skill-pills">
+          <span class="pill pill-soft">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 16.276a1 1 0 0 0 .776.746L13 18.5"/></svg>
+            Sketching
+          </span>
+          <span class="pill pill-soft">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12c2-2.96 0-7-1-8 0 3.038-1.773 4.741-3 6-1.226 1.26-2 3.24-2 5a6 6 0 1 0 12 0c0-1.532-.65-2.614-1-3.5-1.092 1.092-2 1.5-3 1.5-1.638 0-3-1.5-2 1z"/></svg>
+            Storytelling
+          </span>
+          <span class="pill pill-soft">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Time Management
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave: Skills → Projects -->
+<div class="wave-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,20 C480,80 960,0 1440,50 L1440,80 L0,80 Z" fill="#0d0720"/>
+  </svg>
+</div>
+
+<!-- ================================================================
+     PROJECTS
+================================================================ -->
+<section id="projects">
+  <div class="container">
+    <span class="section-tag reveal">Projects</span>
+    <h2 class="section-title reveal">Things I've <span>built</span></h2>
+    <p class="section-sub reveal">A mix of hardware and design work — real builds and case studies.</p>
+
+    <div class="projects-grid">
+
+      <!-- Project 1: Line-Following Bot -->
+      <div class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon violet" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M9 12v4M15 12v4"/></svg>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/johnmulearn/delivery-bot" class="project-link" id="proj1-github" aria-label="View delivery bot on GitHub" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <span class="project-link disabled" aria-label="No live demo available">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </span>
+          </div>
+        </div>
+
+        <h3 class="project-title">Line-Following Delivery Bot</h3>
+        <p class="project-desc">A small robot that follows a taped path to deliver snacks around the hostel corridor — built for our departmental fest and a crowd favourite.</p>
+
+        <p class="project-note" aria-label="This is a physical build">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M9 12v4M15 12v4"/></svg>
+          Physical build — no live demo
+        </p>
+
+        <div class="project-stack">
+          <span class="stack-tag">Arduino</span>
+          <span class="stack-tag">IR Sensors</span>
+          <span class="stack-tag">C</span>
+        </div>
+      </div>
+
+      <!-- Project 2: Recipe App UI -->
+      <div class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon teal" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <div class="project-links">
+            <span class="project-link disabled" aria-label="Design project - no GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </span>
+            <a href="https://behance.net/johnmulearn/recipe-app" class="project-link" id="proj2-demo" aria-label="View recipe app UI on Behance" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <h3 class="project-title">Minimalist Recipe App UI</h3>
+        <p class="project-desc">A UI/UX case study redesigning a cluttered recipe app into a clean, minimal browsing experience — focused on hierarchy, whitespace, and delightful micro-interactions.</p>
+
+        <p class="project-note" aria-label="This is a design project">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 16.276a1 1 0 0 0 .776.746L13 18.5"/></svg>
+          Design project — view on Behance
+        </p>
+
+        <div class="project-stack">
+          <span class="stack-tag">Figma</span>
+          <span class="stack-tag">UI/UX Design</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Wave: Projects → Experience -->
+<div class="wave-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,60 C720,0 1080,80 1440,30 L1440,80 L0,80 Z" fill="#15102e"/>
+  </svg>
+</div>
+
+<!-- ================================================================
+     EXPERIENCE
+================================================================ -->
+<section id="experience">
+  <div class="container">
+    <span class="section-tag reveal">Experience</span>
+    <h2 class="section-title reveal">Where I've <span>contributed</span></h2>
+    <p class="section-sub reveal">Real-world involvement in clubs and technical teams.</p>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-card">
+          <h3 class="timeline-role">Volunteer, Hardware Team</h3>
+          <p class="timeline-org">GreenSpark Robotics Club</p>
+          <span class="timeline-duration">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            August 2026 – Present
+          </span>
+          <p class="timeline-desc">Assist senior members with assembling and testing robot prototypes for inter-college competitions. Hands-on exposure to servo motor calibration, sensor integration, and rapid iteration during build sprints.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave: Experience → Achievements -->
+<div class="wave-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,30 C360,80 1080,0 1440,50 L1440,80 L0,80 Z" fill="#0d0720"/>
+  </svg>
+</div>
+
+<!-- ================================================================
+     ACHIEVEMENTS
+================================================================ -->
+<section id="achievements">
+  <div class="container">
+    <span class="section-tag reveal">Achievements</span>
+    <h2 class="section-title reveal">What I've <span>earned</span></h2>
+    <p class="section-sub reveal">Awards and certifications along the way.</p>
+
+    <div class="achievements-list">
+
+      <!-- Award -->
+      <div class="achievement-item reveal">
+        <div class="achievement-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2"/><path d="m13 12 5.88-9.8"/><path d="M8 7h8"/><circle cx="12" cy="17" r="5"/><path d="M12 18v-2h-.5"/></svg>
+        </div>
+        <div class="achievement-body">
+          <h3 class="achievement-title">2nd Place — Departmental Robotics Fest</h3>
+          <p class="achievement-meta">Kochi Institute of Technology &nbsp;·&nbsp; April 2026</p>
+        </div>
+      </div>
+
+      <!-- Certification -->
+      <div class="achievement-item reveal">
+        <div class="achievement-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="14" x="3" y="5" rx="2"/><path d="M3 10h18M7 15h.01M11 15h2"/></svg>
+        </div>
+        <div class="achievement-body">
+          <h3 class="achievement-title">Introduction to Embedded Systems</h3>
+          <p class="achievement-meta">NPTEL &nbsp;·&nbsp; December 2025</p>
+          <a href="https://nptel.ac.in/verify/xxxxxx" class="achievement-link" id="nptel-cert-link" target="_blank" rel="noopener noreferrer" aria-label="Verify NPTEL certificate">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            Verify Certificate
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Wave: Achievements → Extracurricular -->
+<div class="wave-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,10 C480,80 960,0 1440,60 L1440,80 L0,80 Z" fill="#15102e"/>
+  </svg>
+</div>
+
+<!-- ================================================================
+     EXTRACURRICULAR
+================================================================ -->
+<section id="extracurricular">
+  <div class="container">
+    <span class="section-tag reveal">Extracurricular</span>
+    <h2 class="section-title reveal">Beyond the <span>classroom</span></h2>
+    <p class="section-sub reveal">Community involvement and leadership moments.</p>
+
+    <div class="extra-card reveal">
+      <div class="extra-icon" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <div>
+        <h3 class="extra-role">Volunteer</h3>
+        <p class="extra-org">College Cultural Fest Committee</p>
+        <p class="extra-desc">Helped design posters and manage the sign-up desk for a 2-day inter-college cultural fest, coordinating with team members to ensure smooth registration flow and visual branding consistency across event materials.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave: Extracurricular → Contact -->
+<div class="wave-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,50 C720,0 960,80 1440,20 L1440,80 L0,80 Z" fill="#0d0720"/>
+  </svg>
+</div>
+
+<!-- ================================================================
+     CONTACT
+================================================================ -->
+<section id="contact">
+  <div class="container">
+    <span class="section-tag reveal">Contact</span>
+    <h2 class="section-title reveal">Let's <span>connect</span></h2>
+    <p class="section-sub reveal">Whether it's a project collab, a club invite, or just saying hi — my inbox is open.</p>
+
+    <div class="contact-inner">
+      <!-- Left: links -->
+      <div class="reveal">
+        <h3 class="contact-info-title">Reach me anywhere</h3>
+        <p class="contact-info-desc">I'm always happy to chat about robotics, electronics, design, or anything in between. Drop me a message!</p>
+
+        <div class="contact-links">
+          <div class="contact-link-item">
+            <div class="contact-link-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div class="contact-link-text">
+              <p class="contact-link-label">Email</p>
+              <p class="contact-link-value"><a href="mailto:john.mulearn@gmail.com" id="contact-email-link">john.mulearn@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-link-item">
+            <div class="contact-link-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18l3-.01a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-link-text">
+              <p class="contact-link-label">Phone</p>
+              <p class="contact-link-value"><a href="tel:+919123456789" id="contact-phone-link">+91 91234 56789</a></p>
+            </div>
+          </div>
+
+          <div class="contact-link-item">
+            <div class="contact-link-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="contact-link-text">
+              <p class="contact-link-label">LinkedIn</p>
+              <p class="contact-link-value"><a href="https://linkedin.com/in/johnmulearn" id="contact-linkedin-link" target="_blank" rel="noopener noreferrer">linkedin.com/in/johnmulearn</a></p>
+            </div>
+          </div>
+
+          <div class="contact-link-item">
+            <div class="contact-link-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </div>
+            <div class="contact-link-text">
+              <p class="contact-link-label">GitHub</p>
+              <p class="contact-link-value"><a href="https://github.com/johnmulearn" id="contact-github-link" target="_blank" rel="noopener noreferrer">github.com/johnmulearn</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-social-section">
+          <h4>Find me on</h4>
+          <div class="contact-socials">
+            <a href="https://linkedin.com/in/johnmulearn" class="social-link" id="contact-social-linkedin" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://github.com/johnmulearn" class="social-link" id="contact-social-github" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="mailto:john.mulearn@gmail.com" class="social-link" id="contact-social-email" aria-label="Send email">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: mini card -->
+      <div class="contact-card-visual reveal">
+        <img src="portrait.jpg" alt="John Mulearn" class="contact-portrait-mini" width="100" height="100" />
+        <p class="contact-card-name">John Mulearn</p>
+        <p class="contact-card-title">Electronics &amp; Communication Student</p>
+        <div class="availability-badge">
+          <span class="avail-dot" aria-hidden="true"></span>
+          Open to opportunities
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+     FOOTER
+================================================================ -->
+<div class="wave-divider" aria-hidden="true">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,30 C480,60 960,0 1440,30 L1440,60 L0,60 Z" fill="#15102e"/>
+  </svg>
+</div>
+
+<footer role="contentinfo">
+  <p class="footer-text">
+    Crafted with <span>♥</span> by <strong>John Mulearn</strong> &nbsp;·&nbsp; © 2026 All rights reserved.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
